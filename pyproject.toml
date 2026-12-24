@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rfdropo"
+version = "1.0.0"
+description = "RF-DROPO: data-efficient adaptive Domain Randomization from a single real-world trajectory"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [
+    { name = "Andrea Protopapa" },
+    { name = "Gabriele Tiboni" },
+]
+keywords = ["domain randomization", "sim-to-real", "reinforcement learning", "soft robotics", "system identification"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    # The paper's experiments used nevergrad 0.11.0; RF-DROPO relies on the
+    # CMA optimizer's `es.popsize` attribute.
+    "nevergrad>=0.11.0",
+    "numpy",
+    "scipy",
+]
+
+[project.optional-dependencies]
+scaling = ["scikit-learn"]  # only for reset-based DROPO with scaling=True
+wandb = ["wandb"]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://andreaprotopapa.github.io/rfdropo/"
+Paper = "https://arxiv.org/abs/2612.34831"
+Repository = "https://github.com/andreaprotopapa/rf-dropo"
+
+[tool.setuptools]
+packages = ["rfdropo"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
