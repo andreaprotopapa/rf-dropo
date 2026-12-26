@@ -12,7 +12,7 @@ This package contains the algorithm of the paper:
 The simulators, benchmark tasks and experiments of the paper live in separate repositories that depend on this package:
 
 - [sofa-dr-rl](https://github.com/andreaprotopapa/sofa-dr-rl): SOFA soft-robot tasks (TrunkReach, TrunkPush, TrunkPushObstacle), RL training, real-robot deployment and figure scripts.
-- [genesis-worm](https://github.com/andreaprotopapa/genesis-worm): Worm locomotion task in Genesis (MPM).
+- [genesis-dr-rl](https://github.com/andreaprotopapa/genesis-dr-rl): Worm locomotion task in Genesis (MPM).
 
 ## Installation
 
